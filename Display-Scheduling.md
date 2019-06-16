@@ -4,7 +4,7 @@ The first step we need to do to set up the display scheduling is the install the
 Please note that the following instructions are for interacting with a TV that is connected to the Raspberry Pi through an HDMI cable.
 To set up CEC:
 1. Open up the terminal on the Raspberry Pi (ctrl + alt + t)
-2. Type in the following command: `https://timleland.com/raspberry-pi-turn-tv-onoff-cec/` 
+2. Type in the following command: `sudo apt-get install cec `
 
 ## Resources
 [Raspberry Pi CEC: Turn TV onoff](https://timleland.com/raspberry-pi-turn-tv-onoff-cec/)
